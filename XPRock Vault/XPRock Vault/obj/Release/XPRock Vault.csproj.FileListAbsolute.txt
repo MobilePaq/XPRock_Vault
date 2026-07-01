@@ -1,0 +1,10 @@
+C:\Documents and Settings\Admin41\Мои документы\Visual Studio 2008\Projects\XPRock Vault\XPRock Vault\bin\Release\XPRock Vault.exe
+C:\Documents and Settings\Admin41\Мои документы\Visual Studio 2008\Projects\XPRock Vault\XPRock Vault\bin\Release\XPRock Vault.pdb
+C:\Documents and Settings\Admin41\Мои документы\Visual Studio 2008\Projects\XPRock Vault\XPRock Vault\obj\Release\ResolveAssemblyReference.cache
+C:\Documents and Settings\Admin41\Мои документы\Visual Studio 2008\Projects\XPRock Vault\XPRock Vault\obj\Release\XPRock_Vault.decryptpas.resources
+C:\Documents and Settings\Admin41\Мои документы\Visual Studio 2008\Projects\XPRock Vault\XPRock Vault\obj\Release\XPRock_Vault.Form1.resources
+C:\Documents and Settings\Admin41\Мои документы\Visual Studio 2008\Projects\XPRock Vault\XPRock Vault\obj\Release\XPRock_Vault.newitem.resources
+C:\Documents and Settings\Admin41\Мои документы\Visual Studio 2008\Projects\XPRock Vault\XPRock Vault\obj\Release\XPRock_Vault.Properties.Resources.resources
+C:\Documents and Settings\Admin41\Мои документы\Visual Studio 2008\Projects\XPRock Vault\XPRock Vault\obj\Release\XPRock Vault.csproj.GenerateResource.Cache
+C:\Documents and Settings\Admin41\Мои документы\Visual Studio 2008\Projects\XPRock Vault\XPRock Vault\obj\Release\XPRock Vault.exe
+C:\Documents and Settings\Admin41\Мои документы\Visual Studio 2008\Projects\XPRock Vault\XPRock Vault\obj\Release\XPRock Vault.pdb
